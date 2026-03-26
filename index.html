@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fashion Stitch</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<header>
+  <h1>Fashion Stitch</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h2>Custom Stitching & Fashion Design</h2>
+  <p>We design your style with perfection</p>
+  <button onclick="scrollToContact()">Book Now</button>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>We provide professional tailoring and custom fashion solutions for men & women.</p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card">Custom Stitching</div>
+    <div class="card">Alterations</div>
+    <div class="card">Designer Wear</div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <img src="https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/nyfwsketches-1567608885.jpg">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.IjO7XPcsSC7t4iJsQvdAigHaE2?pid=Api&P=0&h=180">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.KBS_8evfrRCvVRpZxpxnWwHaEO?pid=Api&P=0&h=180">
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form onsubmit="return validateForm()">
+    <input type="text" id="name" placeholder="Aman Tanwar">
+    <input type="email" id="email" placeholder="amanrajput.er@gmail.com">
+    <textarea id="message" placeholder="Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Fashion Stitch</p>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
